@@ -1,0 +1,4 @@
+import re
+page = open("avis.html").read()
+for ref, objet in re.findall(r"<td>([A-Z]+ \d{4}/\d{3})</td><td>(.*?)</td>", page):
+    print(ref, "|", objet)

@@ -1,0 +1,6 @@
+produit,prix
+riz 25kg,18500
+huile 5L,6500
+sucre 1kg,1100
+ciment 50kg,7200
+savon,250
