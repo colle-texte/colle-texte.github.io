@@ -1,0 +1,5 @@
+<div class="carte">
+  <h1>Rodrigue — livraisons à moto</h1>
+  <p>Tout Bangui · 7 j / 7</p>
+  <a href="tel:">Appeler</a>
+</div>

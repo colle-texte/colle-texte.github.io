@@ -1,0 +1,6 @@
+PRIX = {"riz": 18500, "huile": 6500, "sucre": 1100}
+def repondre(msg):
+    for k, v in PRIX.items():
+        if k in msg.lower():
+            return f"{k} : {v} F (marché Combattant)"
+    return "Produit inconnu"

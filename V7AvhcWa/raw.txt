@@ -1,0 +1,3 @@
+const exam = new Date("2027-06-28");
+const j = Math.ceil((exam - new Date()) / 86400000);
+document.getElementById("j").textContent = j + " jours";

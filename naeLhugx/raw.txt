@@ -1,0 +1,1 @@
+{"ville": "Bangui", "unite": "C", "alertes": ["orage", "pluie > 30 mm"], "langue": "fr"}

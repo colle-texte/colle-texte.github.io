@@ -1,0 +1,6 @@
+SELECT produit, SUM(qte) AS stock
+FROM mouvements
+WHERE boutique = 'PK5'
+GROUP BY produit
+HAVING stock < 10
+ORDER BY stock;

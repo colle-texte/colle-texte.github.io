@@ -1,0 +1,7 @@
+poste,montant
+location chaises,45000
+bâches,30000
+orchestre,120000
+boissons,210000
+pagnes,95000
+total,500000
