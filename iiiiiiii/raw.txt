@@ -1,0 +1,4 @@
+import csv
+with open("prix.csv") as f:
+    for l in csv.DictReader(f):
+        print(l["produit"], int(l["prix"]) // 655, "EUR")

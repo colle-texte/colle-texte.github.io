@@ -1,0 +1,5 @@
+<ul class="menu">
+  <li>Poulet braisé · 3 500 F</li>
+  <li>Poisson grillé · 4 000 F</li>
+  <li>Ngunza · 1 500 F</li>
+</ul>

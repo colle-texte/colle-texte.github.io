@@ -1,0 +1,1 @@
+{"station": "km5", "intervalle_min": 10, "seuil_alerte_mm": 30, "canal": "meteo.bangui"}

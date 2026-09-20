@@ -1,0 +1,4 @@
+здравствуйте = bonjour (poli)
+спасибо = merci
+пожалуйста = s’il vous plaît / je vous en prie
+сколько стоит? = combien ça coûte ?
